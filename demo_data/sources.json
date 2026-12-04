@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "size",
+    "title": "Demo Market Report (fictional): {topic}, outlook 2026",
+    "url": "https://example.com/demo/market-report",
+    "snippet": "Fictional demo figure: the market for {topic} is estimated at EUR 2.4 billion in 2026 and is expected to grow about 9% per year until 2030."
+  },
+  {
+    "kind": "size",
+    "title": "Brightwater Research (fictional): {topic} consumer survey",
+    "url": "https://example.com/demo/consumer-survey",
+    "snippet": "In a fictional survey of 1,000 adults, 38% said they buy {topic} at least once a month, and price was the most common reason not to buy."
+  },
+  {
+    "kind": "competitors",
+    "title": "Demo Industry Digest (fictional): who leads in {topic}",
+    "url": "https://example.com/demo/industry-digest",
+    "snippet": "Three fictional companies, Alpenrise, Kettle & Co and Novalia, hold about 45% of the {topic} market, while many small brands share the rest."
+  },
+  {
+    "kind": "competitors",
+    "title": "Demo Retail Weekly (fictional): private labels in {topic}",
+    "url": "https://example.com/demo/retail-weekly",
+    "snippet": "Supermarket private labels grew their share of {topic} to 22% and sell at prices 20 to 30% below the leading brands (fictional figures)."
+  },
+  {
+    "kind": "trends",
+    "title": "Demo Trend Radar 2026 (fictional): {topic}",
+    "url": "https://example.com/demo/trend-radar",
+    "snippet": "Online sales of {topic} grew faster than in-store sales, and subscription boxes are a small but growing niche (fictional)."
+  },
+  {
+    "kind": "risks",
+    "title": "Demo Policy Brief (fictional): new rules for {topic}",
+    "url": "https://example.com/demo/policy-brief",
+    "snippet": "New packaging and labelling rules from 2027 could raise costs for small producers of {topic} by 3 to 5% (fictional)."
+  }
+]

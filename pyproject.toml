@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-team"
+version = "0.1.0"
+description = "A researcher, a writer and a reviewer agent work on one task with LangGraph: the reviewer scores each draft against a checklist and sends it back with feedback until it passes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mahnoor Ghalib" }]
+dependencies = [
+  "langgraph>=0.3",
+  "langchain-core>=0.3",
+  "langchain-google-genai>=2.0",
+  "langchain-ollama>=0.2",
+  "ddgs>=9.0",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.35"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+agent-team = "agent_team.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
